@@ -1,0 +1,43 @@
+name: Update commit graph
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/commit_graph.py
+      - .github/workflows/commit-graph.yml
+
+permissions:
+  contents: write
+
+concurrency: commit-graph
+
+jobs:
+  draw:
+    if: github.repository == 'sivadst/sivadst' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count public commits and draw the graph
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/commit_graph.py > "$RUNNER_TEMP/commits.svg"
+      - name: Publish the graph on its own branch
+        run: |
+          if git ls-remote --exit-code --heads origin activity; then
+            git fetch --depth=1 origin refs/heads/activity
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan activity
+          fi
+          cp "$RUNNER_TEMP/commits.svg" commits.svg
+          git add commits.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public commit history"
+          git push origin HEAD:refs/heads/activity
