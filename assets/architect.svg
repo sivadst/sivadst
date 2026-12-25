@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="284" viewBox="0 0 1120 284" role="img" aria-labelledby="title desc">
+  <title id="title">Selvasiva — The Architect</title>
+  <desc id="desc">AI Engineer and Systems Builder. A drawing of Tokyo Tower above a city skyline at sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".15">
+      <stop stop-color="#0b101c"/><stop offset=".52" stop-color="#15182a"/><stop offset="1" stop-color="#3d2037"/>
+    </linearGradient>
+    <radialGradient id="dusk">
+      <stop stop-color="#ff8950" stop-opacity=".9"/><stop offset=".43" stop-color="#e64535" stop-opacity=".45"/><stop offset="1" stop-color="#b52a46" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe191"/><stop offset=".49" stop-color="#ff9750"/><stop offset="1" stop-color="#fa403b"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1120" height="284" rx="14"/></clipPath>
+    <clipPath id="bands"><path d="M690 0H990V121H690ZM690 122H990V137H690ZM690 139H990V152H690ZM690 155H990V166H690ZM690 170H990V179H690ZM690 184H990V192H690ZM690 198H990V204H690ZM690 211H990V216H690ZM690 224H990V228H690Z"/></clipPath>
+    <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M35 0H0V35" fill="none" stroke="#ddd3fe" stroke-opacity=".085"/>
+    </pattern>
+    <pattern id="windows" width="19" height="28" patternUnits="userSpaceOnUse">
+      <path d="M2 4h7m2 0h3M8 12h6M2 20h3" fill="none" stroke="#ff9562" stroke-width="2"/>
+      <path d="M2 12h3m4 8h5" stroke="#a595ba" stroke-width="1.5"/>
+    </pattern>
+    <g id="building">
+      <path fill="#19182c" d="M0 0h34v108H0z"/>
+      <path fill="url(#windows)" fill-opacity=".42" d="M3 6h28v96H3z"/>
+      <path fill="#0e101e" d="M34 0l10 5v103H34zM5-6h17V0H5z"/>
+      <path d="M14-18V0" stroke="#171321" stroke-width="2"/>
+      <circle cx="14" cy="-18" r="1.6" fill="#ff7453"/>
+    </g>
+    <g id="tower" stroke-linejoin="round">
+      <path d="M-10 139L-4 77H4L10 139L17 168Q26 215 52 254H-52Q-26 215-17 168Z" fill="#e56b42" fill-opacity=".2"/>
+      <g fill="none" stroke="#21152a">
+        <path d="M0 12V79" stroke-width="3"/>
+        <path d="M-4 64L-10 140Q-15 185-47 244M4 64L10 140Q15 185 47 244" stroke-width="4"/>
+        <path d="M-10 140L-14 170L-25 226M10 140L14 170L25 226M-39 233Q0 181 39 233" stroke-width="3"/>
+        <path d="M-5 81L6 95L-7 109L8 124L-10 141M5 81L-6 95L7 109L-8 124L10 141M-13 156L18 176L-24 199L31 217M13 156L-18 176L24 199L-31 217M-21 190H21M-29 207H29M-7 113H7M-8 127H8" stroke-width="2"/>
+        <path d="M-13 162H13M-8 94H8M-6 63H6" stroke-width="3"/>
+      </g>
+      <path fill="#191326" d="M-7 52H7V64H-7ZM-9 75H9V84H-9ZM-18 138H18L16 156H-16Z"/>
+      <path stroke="#ffac66" stroke-width="2" stroke-dasharray="3 2" d="M-14 145H14M-6 79H6M-4 58H4"/>
+      <path stroke="#fc764a" stroke-width="3" d="M0 22V29M0 36V43"/>
+      <circle cy="12" r="2.3" fill="#ff9c63"/>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1120" height="284" fill="url(#sky)"/>
+    <ellipse cx="853" cy="184" rx="385" ry="270" fill="url(#dusk)"/>
+    <rect width="1120" height="284" fill="url(#grid)"/>
+    <g fill="none" stroke="#ffb588" stroke-opacity=".35">
+      <circle cx="840" cy="143" r="128"/><circle cx="840" cy="143" r="136" stroke-dasharray="1 8"/>
+      <path d="M632 143H1090M840 0V268M670 56L1076 219M1070 23L679 227" stroke-opacity=".16"/>
+      <path d="M630 99h12m-6-6v12M1050 63h16m-8-8v16M976 143h18m-9-9v18"/>
+    </g>
+    <g fill="#ffe0ba">
+      <circle cx="700" cy="42" r="1.7"/><circle cx="1018" cy="92" r="1.4"/><circle cx="674" cy="128" r="1"/><circle cx="1034" cy="39" r="1"/><circle cx="609" cy="36" r="1"/><circle cx="982" cy="55" r="1"/>
+    </g>
+    <circle cx="840" cy="143" r="111" fill="url(#sun)" clip-path="url(#bands)"/>
+    <path fill="#c75a52" d="M585 225L634 205L661 203L703 176L723 171L747 151L761 151L786 174L836 196L895 210L984 169L1011 177L1090 147L1120 151V284H585Z"/>
+    <path fill="#fcc78e" d="M723 171L747 151H761L785 174L762 164L764 170L751 162L740 167L743 161Z"/>
+    <path fill="#673046" d="M490 272L650 218L701 198L731 186L791 207L804 201L856 217L895 210L963 187L991 190L1083 155L1120 170V284H500Z"/>
+    <path fill="#392139" d="M538 278V254H602V241H625V218H682V202H705V219H732V199H749V211H769V185H783V206H815V191H829V215H861V201H906V174H927V215H956V170H990V195H1031V143H1046V198H1076V167H1120V284Z"/>
+    <use href="#tower" transform="translate(877 5)"/>
+    <use href="#building" transform="translate(572 249) scale(.64)"/>
+    <use href="#building" transform="translate(612 236) scale(.78)"/>
+    <use href="#building" transform="translate(657 202) scale(.92)"/>
+    <use href="#building" transform="translate(712 226) scale(.75)"/>
+    <use href="#building" transform="translate(756 211)"/>
+    <use href="#building" transform="translate(807 233)"/>
+    <use href="#building" transform="translate(897 223)"/>
+    <use href="#building" transform="translate(938 190) scale(.92)"/>
+    <use href="#building" transform="translate(982 153) scale(1.25)"/>
+    <use href="#building" transform="translate(1038 200)"/>
+    <use href="#building" transform="translate(1085 119) scale(1.55)"/>
+    <path d="M449 284V276H549V268H632V254H684V269H729V252H778V243H797V256H820V246H842V232H858V222H903V255H954V235H978V247H1005V224H1043V211H1069V182H1120V284Z" fill="#0c0f1c"/>
+    <path d="M993 138Q1055 198 1120 135M993 145Q1058 215 1120 146M1030 284V127M1017 138H1044M1017 144H1044" fill="none" stroke="#11101f" stroke-width="2.5"/>
+    <path d="M48 45h7l-9 19h-7zm12 0h7l-9 19h-7zm12 0h7l-9 19h-7z" fill="#ff865c"/>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <text x="94" y="64" font-size="24" font-weight="bold" letter-spacing="4" fill="#ffab7f">SELVASIVA</text>
+      <text x="39" y="156" font-size="74" font-weight="900" letter-spacing="-3" fill="#fff5e6">THE ARCHITECT</text>
+      <text x="44" y="206" fill="#e7d8d2" font-size="27" letter-spacing=".8">AI Engineer<tspan dx="14" fill="#ff855a">/</tspan><tspan dx="14">Systems Builder</tspan></text>
+    </g>
+    <path d="M45 249h423" stroke="#928897" stroke-opacity=".44"/>
+    <path d="M45 249h65" stroke="#ff885e" stroke-width="3"/>
+  </g>
+</svg>
