@@ -11,10 +11,12 @@ from urllib.request import Request, urlopen
 PERIODS = 18
 
 
-def public_commits(start, end):
+def public_commits(start, end, order="desc"):
     # The search total includes all matches, even above the 1,000-result page limit.
     query = f"author:sivadst is:public author-date:{start}..{end}"
-    url = "https://api.github.com/search/commits?" + urlencode({"q": query, "per_page": 1})
+    url = "https://api.github.com/search/commits?" + urlencode({
+        "q": query, "per_page": 1, "sort": "author-date", "order": order,
+    })
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "sivadst-profile"}
     try:
         with urlopen(Request(url, headers=headers), timeout=15) as response:
@@ -38,9 +40,9 @@ def history(today):
         print(f"Checking public commits for {start} to {end}", file=sys.stderr)
         count = public_commits(start, end)
         if count is None:
-            # Search timeouts can return HTTP 200 with partial data. Retry once.
+            # Reversing the order avoids reusing a cached partial search.
             time.sleep(10)
-            count = public_commits(start, end)
+            count = public_commits(start, end, order="asc")
         if count is None:
             raise RuntimeError(f"Incomplete GitHub results for {start} to {end}")
         yield start, end, count
