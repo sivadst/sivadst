@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3N0bHVhZ2N2amo3dTZvMXpxc2dmMWgzdHUwaTRyenlsYWc2b2N5NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mvgtNtBDPyZWWDtSr0/giphy.gif" width="480" alt="Rajinikanth walking with his team in a suit and sunglasses">
+</p>
+
+<p align="center">
   <img src="./assets/architect.svg" width="100%" alt="Selvasiva — The Architect · AI Engineer and Systems Builder">
 </p>
 
@@ -27,14 +31,11 @@ I’m open to **research collaborations, internships, and AI projects**.
 | Systems | C++, FastAPI, Docker, Linux |
 | Development | Git, GitHub, VS Code, Jupyter, LaTeX |
 
-<details>
-<summary><strong>What I study</strong></summary>
+## What I study
 
 - **Foundations** — Linear algebra, calculus, mathematical modeling, and research methods.
 - **AI** — Deep learning, computer vision, natural language processing, and large language models.
 - **Engineering** — System design, data pipelines, and analytics.
-
-</details>
 
 ## GitHub activity
 
@@ -55,27 +56,6 @@ I’m open to **research collaborations, internships, and AI projects**.
   &nbsp;
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=sivadst&amp;style=flat-square&amp;color=bb5036&amp;label=Profile+views">
 </p>
-
-<details>
-<summary><strong>Behind The Architect</strong> · Principles and inspirations</summary>
-
-### How I work
-
-**Discipline.** The one variable fully under my control. Protecting it is the whole game.
-
-**Leverage.** Build once. Let it compound while you sleep. Then build again.
-
-**Growth.** Student → engineer → whatever comes next. Each phase earned.
-
-<p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3N0bHVhZ2N2amo3dTZvMXpxc2dmMWgzdHUwaTRyenlsYWc2b2N5NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mvgtNtBDPyZWWDtSr0/giphy.gif" width="480" alt="A man in a suit and sunglasses walks down a hallway with his team">
-</p>
-
-I draw inspiration from the worlds of Rockstar Games, the city lights of *Cyberpunk 2077*, the scale of *Interstellar*, and the storytelling in *Red Dead Redemption 2*.
-
-*The real project is the person building. Keep going.*
-
-</details>
 
 ---
 
