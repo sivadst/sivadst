@@ -23,8 +23,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Count public commits and draw the graph
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/commit_graph.py > "$RUNNER_TEMP/commits.svg"
       - name: Publish the graph on its own branch
         run: |

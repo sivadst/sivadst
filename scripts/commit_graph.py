@@ -1,6 +1,5 @@
 """Draw the profile's commit history with only the Python standard library."""
 import json
-import os
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -17,9 +16,6 @@ def public_commits(start, end):
     query = f"author:sivadst is:public author-date:{start}..{end}"
     url = "https://api.github.com/search/commits?" + urlencode({"q": query, "per_page": 1})
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "sivadst-profile"}
-    token = os.getenv("GITHUB_TOKEN")
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
     try:
         with urlopen(Request(url, headers=headers), timeout=15) as response:
             data = json.load(response)
@@ -28,9 +24,7 @@ def public_commits(start, end):
         if error.headers.get_content_type() == "application/json":
             message = json.load(error).get("message", message)
         raise RuntimeError(f"GitHub search stopped ({error.code}): {message}") from None
-    if data["incomplete_results"]:
-        raise RuntimeError(f"Incomplete GitHub results for {start} to {end}")
-    return data["total_count"]
+    return None if data["incomplete_results"] else data["total_count"]
 
 
 def history(today):
@@ -42,7 +36,14 @@ def history(today):
         end = today - timedelta(days=14 * i)
         start = end - timedelta(days=13)
         print(f"Checking public commits for {start} to {end}", file=sys.stderr)
-        yield start, end, public_commits(start, end)
+        count = public_commits(start, end)
+        if count is None:
+            # Search timeouts can return HTTP 200 with partial data. Retry once.
+            time.sleep(10)
+            count = public_commits(start, end)
+        if count is None:
+            raise RuntimeError(f"Incomplete GitHub results for {start} to {end}")
+        yield start, end, count
 
 
 def curve(points):
