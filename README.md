@@ -38,6 +38,12 @@ I’m open to **research collaborations, internships, and AI projects**.
 
 ## GitHub activity
 
+<p align="center">
+  <a href="https://github.com/search?q=author%3Asivadst+is%3Apublic&amp;type=commits">
+    <img width="100%" src="https://raw.githubusercontent.com/sivadst/sivadst/refs/heads/activity/commits.svg" alt="My public GitHub commits in two-week intervals over the past 36 weeks">
+  </a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sivadst/sivadst/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sivadst/sivadst/output/github-contribution-grid-snake.svg">
