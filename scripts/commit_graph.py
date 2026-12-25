@@ -1,9 +1,11 @@
 """Draw the profile's commit history with only the Python standard library."""
 import json
 import os
+import sys
 import time
 from datetime import datetime, timedelta, timezone
 from math import sqrt
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -18,8 +20,14 @@ def public_commits(start, end):
     token = os.getenv("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    with urlopen(Request(url, headers=headers), timeout=15) as response:
-        data = json.load(response)
+    try:
+        with urlopen(Request(url, headers=headers), timeout=15) as response:
+            data = json.load(response)
+    except HTTPError as error:
+        message = error.reason
+        if error.headers.get_content_type() == "application/json":
+            message = json.load(error).get("message", message)
+        raise RuntimeError(f"GitHub search stopped ({error.code}): {message}") from None
     if data["incomplete_results"]:
         raise RuntimeError(f"Incomplete GitHub results for {start} to {end}")
     return data["total_count"]
@@ -28,10 +36,12 @@ def public_commits(start, end):
 def history(today):
     """Count commits in 18 consecutive two-week windows, newest ending today (UTC)."""
     for i in reversed(range(PERIODS)):
+        # Pace all searches below ten per minute, even on hosted runners.
         if i != PERIODS - 1:
-            time.sleep(1 if os.getenv("GITHUB_TOKEN") else 6.2)
+            time.sleep(6.2)
         end = today - timedelta(days=14 * i)
         start = end - timedelta(days=13)
+        print(f"Checking public commits for {start} to {end}", file=sys.stderr)
         yield start, end, public_commits(start, end)
 
 
