@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324"
     role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
-  <title id="title">2,026 public commits by sivadst, 19 Apr – 26 Dec 2026</title>
-  <desc id="desc">Public GitHub commits by author date in UTC. Each point ends a 14-day period. Square root scale. 2026-04-19 to 2026-05-02: 29. 2026-05-03 to 2026-05-16: 26. 2026-05-17 to 2026-05-30: 147. 2026-05-31 to 2026-06-13: 67. 2026-06-14 to 2026-06-27: 115. 2026-06-28 to 2026-07-11: 230. 2026-07-12 to 2026-07-25: 1084. 2026-07-26 to 2026-08-08: 118. 2026-08-09 to 2026-08-22: 2. 2026-08-23 to 2026-09-05: 65. 2026-09-06 to 2026-09-19: 11. 2026-09-20 to 2026-10-03: 104. 2026-10-04 to 2026-10-17: 5. 2026-10-18 to 2026-10-31: 0. 2026-11-01 to 2026-11-14: 0. 2026-11-15 to 2026-11-28: 2. 2026-11-29 to 2026-12-12: 1. 2026-12-13 to 2026-12-26: 20.</desc>
+  <title id="title">2,028 public commits by sivadst, 20 Apr – 27 Dec 2026</title>
+  <desc id="desc">Public GitHub commits by author date in UTC. Each point ends a 14-day period. Square root scale. 2026-04-20 to 2026-05-03: 29. 2026-05-04 to 2026-05-17: 42. 2026-05-18 to 2026-05-31: 131. 2026-06-01 to 2026-06-14: 67. 2026-06-15 to 2026-06-28: 240. 2026-06-29 to 2026-07-12: 105. 2026-07-13 to 2026-07-26: 1122. 2026-07-27 to 2026-08-09: 80. 2026-08-10 to 2026-08-23: 11. 2026-08-24 to 2026-09-06: 56. 2026-09-07 to 2026-09-20: 56. 2026-09-21 to 2026-10-04: 59. 2026-10-05 to 2026-10-18: 5. 2026-10-19 to 2026-11-01: 0. 2026-11-02 to 2026-11-15: 0. 2026-11-16 to 2026-11-29: 2. 2026-11-30 to 2026-12-13: 1. 2026-12-14 to 2026-12-27: 22.</desc>
   <style>
     @media (max-width: 600px) {
       .detail { display: none }
@@ -19,45 +19,45 @@
   </defs>
   <rect width="960" height="324" rx="16" fill="#0d1321"/>
   <path d="M34 29h7l-9 19h-7zm12 0h7l-9 19h-7zm12 0h7l-9 19h-7z" fill="#ff865c"/>
-  <text class="total" x="80" y="49" fill="#fff5e6" font-size="30" font-weight="bold">2,026 public commits</text>
-  <text class="range" x="928" y="47" fill="#e7d8d2" font-size="22" text-anchor="end">19 Apr – 26 Dec 2026</text>
+  <text class="total" x="80" y="49" fill="#fff5e6" font-size="30" font-weight="bold">2,028 public commits</text>
+  <text class="range" x="928" y="47" fill="#e7d8d2" font-size="22" text-anchor="end">20 Apr – 27 Dec 2026</text>
   <text class="caption" x="80" y="80" fill="#aab5c7" font-size="18">14-day totals · Square root scale</text>
   <g class="labels" fill="#adbacd" font-size="18">
     <path d="M80 266.00H896" stroke="#30394b" stroke-dasharray="4 6"/>
 <text x="68" y="272.00" text-anchor="end">0</text>
-<path d="M80 223.78H896" stroke="#30394b" stroke-dasharray="4 6"/>
-<text x="68" y="229.78" text-anchor="end">100</text>
-<path d="M80 181.56H896" stroke="#30394b" stroke-dasharray="4 6"/>
-<text x="68" y="187.56" text-anchor="end">400</text>
-<path d="M80 139.35H896" stroke="#30394b" stroke-dasharray="4 6"/>
-<text x="68" y="145.35" text-anchor="end">900</text>
-<text x="80" y="305" text-anchor="middle">02 May</text>
-<text class="detail" x="224" y="305" text-anchor="middle">13 Jun</text>
-<text x="368" y="305" text-anchor="middle">25 Jul</text>
-<text class="detail" x="512" y="305" text-anchor="middle">05 Sep</text>
-<text x="656" y="305" text-anchor="middle">17 Oct</text>
-<text class="detail" x="800" y="305" text-anchor="middle">28 Nov</text>
-<text x="896" y="305" text-anchor="middle">26 Dec</text>
+<path d="M80 224.50H896" stroke="#30394b" stroke-dasharray="4 6"/>
+<text x="68" y="230.50" text-anchor="end">100</text>
+<path d="M80 183.01H896" stroke="#30394b" stroke-dasharray="4 6"/>
+<text x="68" y="189.01" text-anchor="end">400</text>
+<path d="M80 141.51H896" stroke="#30394b" stroke-dasharray="4 6"/>
+<text x="68" y="147.51" text-anchor="end">900</text>
+<text x="80" y="305" text-anchor="middle">03 May</text>
+<text class="detail" x="224" y="305" text-anchor="middle">14 Jun</text>
+<text x="368" y="305" text-anchor="middle">26 Jul</text>
+<text class="detail" x="512" y="305" text-anchor="middle">06 Sep</text>
+<text x="656" y="305" text-anchor="middle">18 Oct</text>
+<text class="detail" x="800" y="305" text-anchor="middle">29 Nov</text>
+<text x="896" y="305" text-anchor="middle">27 Dec</text>
   </g>
-  <path d="M80 243.26 C96.00 243.67 112.00 244.47 128 244.47 C144.00 244.47 160.00 214.81 176 214.81 C192.00 214.81 208.00 231.44 224 231.44 C240.00 231.44 256.00 225.27 272 220.73 C288.00 216.18 304.00 211.97 320 201.97 C336.00 191.97 352.00 127.00 368 127.00 C384.00 127.00 400.00 201.52 416 220.14 C432.00 238.76 448.00 260.03 464 260.03 C480.00 260.03 496.00 231.96 512 231.96 C528.00 231.96 544.00 252.00 560 252.00 C576.00 252.00 592.00 222.95 608 222.95 C624.00 222.95 640.00 251.65 656 256.56 C672.00 261.47 688.00 266.00 704 266.00 C720.00 266.00 736.00 266.00 752 266.00 C768.00 266.00 784.00 260.03 800 260.03 C816.00 260.03 832.00 261.78 848 261.78 C864.00 261.78 880.00 252.01 896 247.12 V266 H80Z" fill="url(#fill)"/>
-  <path class="line" d="M80 243.26 C96.00 243.67 112.00 244.47 128 244.47 C144.00 244.47 160.00 214.81 176 214.81 C192.00 214.81 208.00 231.44 224 231.44 C240.00 231.44 256.00 225.27 272 220.73 C288.00 216.18 304.00 211.97 320 201.97 C336.00 191.97 352.00 127.00 368 127.00 C384.00 127.00 400.00 201.52 416 220.14 C432.00 238.76 448.00 260.03 464 260.03 C480.00 260.03 496.00 231.96 512 231.96 C528.00 231.96 544.00 252.00 560 252.00 C576.00 252.00 592.00 222.95 608 222.95 C624.00 222.95 640.00 251.65 656 256.56 C672.00 261.47 688.00 266.00 704 266.00 C720.00 266.00 736.00 266.00 752 266.00 C768.00 266.00 784.00 260.03 800 260.03 C816.00 260.03 832.00 261.78 848 261.78 C864.00 261.78 880.00 252.01 896 247.12" fill="none" stroke="#69dbac" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="80" cy="243.26" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="128" cy="244.47" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="176" cy="214.81" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="224" cy="231.44" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="272" cy="220.73" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="320" cy="201.97" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+  <path d="M80 243.65 C96.00 242.14 112.00 241.59 128 239.11 C144.00 236.62 160.00 218.50 176 218.50 C192.00 218.50 208.00 232.03 224 232.03 C240.00 232.03 256.00 201.71 272 201.71 C288.00 201.71 304.00 223.48 320 223.48 C336.00 223.48 352.00 127.00 368 127.00 C384.00 127.00 400.00 216.22 416 228.88 C432.00 241.55 448.00 252.24 464 252.24 C480.00 252.24 496.00 234.95 512 234.95 C528.00 234.95 544.00 234.95 560 234.95 C576.00 234.95 592.00 234.13 608 234.13 C624.00 234.13 640.00 252.34 656 256.72 C672.00 261.11 688.00 266.00 704 266.00 C720.00 266.00 736.00 266.00 752 266.00 C768.00 266.00 784.00 260.13 800 260.13 C816.00 260.13 832.00 261.85 848 261.85 C864.00 261.85 880.00 251.64 896 246.54 V266 H80Z" fill="url(#fill)"/>
+  <path class="line" d="M80 243.65 C96.00 242.14 112.00 241.59 128 239.11 C144.00 236.62 160.00 218.50 176 218.50 C192.00 218.50 208.00 232.03 224 232.03 C240.00 232.03 256.00 201.71 272 201.71 C288.00 201.71 304.00 223.48 320 223.48 C336.00 223.48 352.00 127.00 368 127.00 C384.00 127.00 400.00 216.22 416 228.88 C432.00 241.55 448.00 252.24 464 252.24 C480.00 252.24 496.00 234.95 512 234.95 C528.00 234.95 544.00 234.95 560 234.95 C576.00 234.95 592.00 234.13 608 234.13 C624.00 234.13 640.00 252.34 656 256.72 C672.00 261.11 688.00 266.00 704 266.00 C720.00 266.00 736.00 266.00 752 266.00 C768.00 266.00 784.00 260.13 800 260.13 C816.00 260.13 832.00 261.85 848 261.85 C864.00 261.85 880.00 251.64 896 246.54" fill="none" stroke="#69dbac" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="80" cy="243.65" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="128" cy="239.11" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="176" cy="218.50" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="224" cy="232.03" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="272" cy="201.71" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="320" cy="223.48" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
 <circle cx="368" cy="127.00" r="6" fill="#ff996b" stroke="#101725" stroke-width="2"/>
-<text class="peak" x="368" y="112.00" fill="#ff996b" font-weight="bold" font-size="20" text-anchor="middle">1,084</text>
-<circle cx="416" cy="220.14" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="464" cy="260.03" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="512" cy="231.96" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="560" cy="252.00" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="608" cy="222.95" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="656" cy="256.56" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<text class="peak" x="368" y="112.00" fill="#ff996b" font-weight="bold" font-size="20" text-anchor="middle">1,122</text>
+<circle cx="416" cy="228.88" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="464" cy="252.24" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="512" cy="234.95" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="560" cy="234.95" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="608" cy="234.13" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="656" cy="256.72" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
 <circle cx="704" cy="266.00" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
 <circle cx="752" cy="266.00" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="800" cy="260.03" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="848" cy="261.78" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
-<circle cx="896" cy="247.12" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="800" cy="260.13" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="848" cy="261.85" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
+<circle cx="896" cy="246.54" r="4" fill="#69dbac" stroke="#101725" stroke-width="2"/>
 </svg>
