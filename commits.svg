@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324"
     role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
-  <title id="title">2,028 public commits by sivadst, 24 Apr – 31 Dec 2026</title>
-  <desc id="desc">Public GitHub commits by author date in UTC. Each point ends a 14-day period. Square root scale. 2026-04-24 to 2026-05-07: 29. 2026-05-08 to 2026-05-21: 44. 2026-05-22 to 2026-06-04: 159. 2026-06-05 to 2026-06-18: 45. 2026-06-19 to 2026-07-02: 232. 2026-07-03 to 2026-07-16: 1145. 2026-07-17 to 2026-07-30: 162. 2026-07-31 to 2026-08-13: 0. 2026-08-14 to 2026-08-27: 14. 2026-08-28 to 2026-09-10: 55. 2026-09-11 to 2026-09-24: 54. 2026-09-25 to 2026-10-08: 59. 2026-10-09 to 2026-10-22: 5. 2026-10-23 to 2026-11-05: 0. 2026-11-06 to 2026-11-19: 2. 2026-11-20 to 2026-12-03: 1. 2026-12-04 to 2026-12-17: 0. 2026-12-18 to 2026-12-31: 22.</desc>
+  <title id="title">2,028 public commits by sivadst, 25 Apr 2026 – 01 Jan 2027</title>
+  <desc id="desc">Public GitHub commits by author date in UTC. Each point ends a 14-day period. Square root scale. 2026-04-25 to 2026-05-08: 29. 2026-05-09 to 2026-05-22: 44. 2026-05-23 to 2026-06-05: 159. 2026-06-06 to 2026-06-19: 45. 2026-06-20 to 2026-07-03: 232. 2026-07-04 to 2026-07-17: 1145. 2026-07-18 to 2026-07-31: 162. 2026-08-01 to 2026-08-14: 0. 2026-08-15 to 2026-08-28: 14. 2026-08-29 to 2026-09-11: 55. 2026-09-12 to 2026-09-25: 54. 2026-09-26 to 2026-10-09: 59. 2026-10-10 to 2026-10-23: 5. 2026-10-24 to 2026-11-06: 0. 2026-11-07 to 2026-11-20: 2. 2026-11-21 to 2026-12-04: 1. 2026-12-05 to 2026-12-18: 0. 2026-12-19 to 2027-01-01: 22.</desc>
   <style>
     @media (max-width: 600px) {
       .detail { display: none }
@@ -20,7 +20,7 @@
   <rect width="960" height="324" rx="16" fill="#0d1321"/>
   <path d="M34 29h7l-9 19h-7zm12 0h7l-9 19h-7zm12 0h7l-9 19h-7z" fill="#ff865c"/>
   <text class="total" x="80" y="49" fill="#fff5e6" font-size="30" font-weight="bold">2,028 public commits</text>
-  <text class="range" x="928" y="47" fill="#e7d8d2" font-size="22" text-anchor="end">24 Apr – 31 Dec 2026</text>
+  <text class="range" x="928" y="47" fill="#e7d8d2" font-size="22" text-anchor="end">25 Apr 2026 – 01 Jan 2027</text>
   <text class="caption" x="80" y="80" fill="#aab5c7" font-size="18">14-day totals · Square root scale</text>
   <g class="labels" fill="#adbacd" font-size="18">
     <path d="M80 266.00H896" stroke="#30394b" stroke-dasharray="4 6"/>
@@ -31,13 +31,13 @@
 <text x="68" y="189.84" text-anchor="end">400</text>
 <path d="M80 142.77H896" stroke="#30394b" stroke-dasharray="4 6"/>
 <text x="68" y="148.77" text-anchor="end">900</text>
-<text x="80" y="305" text-anchor="middle">07 May</text>
-<text class="detail" x="224" y="305" text-anchor="middle">18 Jun</text>
-<text x="368" y="305" text-anchor="middle">30 Jul</text>
-<text class="detail" x="512" y="305" text-anchor="middle">10 Sep</text>
-<text x="656" y="305" text-anchor="middle">22 Oct</text>
-<text class="detail" x="800" y="305" text-anchor="middle">03 Dec</text>
-<text x="896" y="305" text-anchor="middle">31 Dec</text>
+<text x="80" y="305" text-anchor="middle">08 May</text>
+<text class="detail" x="224" y="305" text-anchor="middle">19 Jun</text>
+<text x="368" y="305" text-anchor="middle">31 Jul</text>
+<text class="detail" x="512" y="305" text-anchor="middle">11 Sep</text>
+<text x="656" y="305" text-anchor="middle">23 Oct</text>
+<text class="detail" x="800" y="305" text-anchor="middle">04 Dec</text>
+<text x="896" y="305" text-anchor="middle">01 Jan</text>
   </g>
   <path d="M80 243.88 C96.00 242.17 112.00 241.58 128 238.75 C144.00 235.92 160.00 214.20 176 214.20 C192.00 214.20 208.00 238.44 224 238.44 C240.00 238.44 256.00 219.44 272 203.43 C288.00 187.42 304.00 127.00 320 127.00 C336.00 127.00 352.00 191.97 368 213.72 C384.00 235.46 400.00 266.00 416 266.00 C432.00 266.00 448.00 255.71 464 250.63 C480.00 245.55 496.00 235.54 512 235.54 C528.00 235.54 544.00 235.81 560 235.81 C576.00 235.81 592.00 234.45 608 234.45 C624.00 234.45 640.00 252.47 656 256.81 C672.00 261.16 688.00 266.00 704 266.00 C720.00 266.00 736.00 260.19 752 260.19 C768.00 260.19 784.00 261.09 800 261.89 C816.00 262.69 832.00 266.00 848 266.00 C864.00 266.00 880.00 253.16 896 246.73 V266 H80Z" fill="url(#fill)"/>
   <path class="line" d="M80 243.88 C96.00 242.17 112.00 241.58 128 238.75 C144.00 235.92 160.00 214.20 176 214.20 C192.00 214.20 208.00 238.44 224 238.44 C240.00 238.44 256.00 219.44 272 203.43 C288.00 187.42 304.00 127.00 320 127.00 C336.00 127.00 352.00 191.97 368 213.72 C384.00 235.46 400.00 266.00 416 266.00 C432.00 266.00 448.00 255.71 464 250.63 C480.00 245.55 496.00 235.54 512 235.54 C528.00 235.54 544.00 235.81 560 235.81 C576.00 235.81 592.00 234.45 608 234.45 C624.00 234.45 640.00 252.47 656 256.81 C672.00 261.16 688.00 266.00 704 266.00 C720.00 266.00 736.00 260.19 752 260.19 C768.00 260.19 784.00 261.09 800 261.89 C816.00 262.69 832.00 266.00 848 266.00 C864.00 266.00 880.00 253.16 896 246.73" fill="none" stroke="#69dbac" stroke-width="4" stroke-linecap="round"/>
